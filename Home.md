@@ -1,1 +1,2 @@
-Welcome to the NetX wiki!
+With the release of .NET 10 comes a powerful new feature to C#, dotnet run file. This capability in the new .NET build toolchain lets us run C# files directly from the dotnet run command. This means that we can easily execute functionality, using C#, in a manner very similar to writing scripts. To find out more about this feature here: https://devblogs.microsoft.com/dotnet/announcing-dotnet-run-app/
+
